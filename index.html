@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Guía de Estilos - Design System</title>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="py-l">
+            <h1 class="text-center mb-s">Guía de Estilos</h1>
+            <p class="text-center text-secondary">Design System Moderno y Minimalista</p>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="card main-section" style="margin-bottom: 80px;">
+            <div class="d-flex gap-s flex-wrap justify-center">
+                <a href="#colores" class="btn btn-tertiary btn-small">Colores</a>
+                <a href="#tipografia" class="btn btn-tertiary btn-small">Tipografía</a>
+                <a href="#botones" class="btn btn-tertiary btn-small">Botones</a>
+                <a href="#formularios" class="btn btn-tertiary btn-small">Formularios</a>
+                <a href="#componentes" class="btn btn-tertiary btn-small">Componentes</a>
+                <a href="#espaciado" class="btn btn-tertiary btn-small">Espaciado</a>
+            </div>
+        </nav>
+
+        <!-- Colores -->
+        <section id="colores" class="card main-section" style="margin-bottom: 80px;">
+            <h2 class="mb-m">Paleta de Colores</h2>
+            
+            <div class="mb-m">
+                <h4 class="mb-s">Colores de Sistema</h4>
+                <div class="d-flex gap-s flex-wrap">
+                    <div class="d-flex align-center gap-s">
+                        <div style="width: 24px; height: 24px; background-color: #28A745; border-radius: 4px;"></div>
+                        <div>
+                            <span class="body-small fw-medium">Éxito</span>
+                            <p class="caption mb-0 text-secondary">#28A745</p>
+                        </div>
+                    </div>
+                    <div class="d-flex align-center gap-s">
+                        <div style="width: 24px; height: 24px; background-color: #DC3545; border-radius: 4px;"></div>
+                        <div>
+                            <span class="body-small fw-medium">Error</span>
+                            <p class="caption mb-0 text-secondary">#DC3545</p>
+                        </div>
+                    </div>
+                    <div class="d-flex align-center gap-s">
+                        <div style="width: 24px; height: 24px; background-color: #FFC107; border-radius: 4px;"></div>
+                        <div>
+                            <span class="body-small fw-medium">Advertencia</span>
+                            <p class="caption mb-0 text-secondary">#FFC107</p>
+                        </div>
+                    </div>
+                    <div class="d-flex align-center gap-s">
+                        <div style="width: 24px; height: 24px; background-color: #17A2B8; border-radius: 4px;"></div>
+                        <div>
+                            <span class="body-small fw-medium">Información</span>
+                            <p class="caption mb-0 text-secondary">#17A2B8</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h4 class="mb-s">Color Principal</h4>
+                <div class="d-flex gap-m">
+                    <div class="d-flex align-center gap-s">
+                        <div style="width: 32px; height: 32px; background-color: #8DB580; border-radius: 4px;"></div>
+                        <div>
+                            <span class="body-small fw-medium">Primario</span>
+                            <p class="caption mb-0 text-secondary">#8DB580</p>
+                        </div>
+                    </div>
+                    <div class="d-flex align-center gap-s">
+                        <div style="width: 32px; height: 32px; background-color: #7BA76C; border-radius: 4px;"></div>
+                        <div>
+                            <span class="body-small fw-medium">Hover</span>
+                            <p class="caption mb-0 text-secondary">#7BA76C</p>
+                        </div>
+                    </div>
+                    <div class="d-flex align-center gap-s">
+                        <div style="width: 32px; height: 32px; background-color: #6B9456; border-radius: 4px;"></div>
+                        <div>
+                            <span class="body-small fw-medium">Pressed</span>
+                            <p class="caption mb-0 text-secondary">#6B9456</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tipografía -->
+        <section id="tipografia" class="card main-section" style="margin-bottom: 80px;">
+            <h2 class="mb-m">Tipografía</h2>
+            
+            <div class="row">
+                <div class="col-6">
+                    <h4 class="mb-s">Títulos</h4>
+                    <div class="mb-m">
+                        <div class="mb-s">
+                            <h1 style="font-size: 24px; margin-bottom: 4px;">H1: Título Principal</h1>
+                            <span class="caption text-secondary">Poppins Bold 32px</span>
+                        </div>
+                        <div class="mb-s">
+                            <h2 style="font-size: 20px; margin-bottom: 4px;">H2: Título de Sección</h2>
+                            <span class="caption text-secondary">Poppins SemiBold 24px</span>
+                        </div>
+                        <div class="mb-s">
+                            <h3 style="font-size: 18px; margin-bottom: 4px;">H3: Subtítulo</h3>
+                            <span class="caption text-secondary">Poppins Medium 20px</span>
+                        </div>
+                        <div>
+                            <h4 style="margin-bottom: 4px;">H4: Título de Card</h4>
+                            <span class="caption text-secondary">Poppins Medium 18px</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-6">
+                    <h4 class="mb-s">Texto de Cuerpo</h4>
+                    <div class="mb-m">
+                        <div class="mb-s">
+                            <p class="body-large mb-xs">Body Large: Texto principal</p>
+                            <span class="caption text-secondary">Poppins Regular 16px</span>
+                        </div>
+                        <div class="mb-s">
+                            <p class="body mb-xs">Body: Texto estándar</p>
+                            <span class="caption text-secondary">Poppins Regular 14px</span>
+                        </div>
+                        <div class="mb-s">
+                            <p class="body-small mb-xs">Body Small: Texto secundario</p>
+                            <span class="caption text-secondary">Poppins Regular 12px</span>
+                        </div>
+                        <div>
+                            <p class="caption mb-xs">Caption: Metadatos y labels</p>
+                            <span class="caption text-secondary">Poppins Light 11px</span>
+                        </div>
+                    </div>
+                    
+                    <h4 class="mb-s">Pesos</h4>
+                    <div class="d-flex gap-s flex-wrap">
+                        <span class="fw-light body-small">Light</span>
+                        <span class="fw-regular body-small">Regular</span>
+                        <span class="fw-medium body-small">Medium</span>
+                        <span class="fw-semibold body-small">SemiBold</span>
+                        <span class="fw-bold body-small">Bold</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Botones -->
+        <section id="botones" class="card main-section" style="margin-bottom: 80px;">
+            <h2 class="mb-m">Botones</h2>
+            
+            <div class="row">
+                <div class="col-6">
+                    <h4 class="mb-s">Variantes</h4>
+                    <div class="d-flex flex-column demo-buttons mb-m">
+                        <button class="btn btn-primary" style="margin: 4px 0;">Botón Primario</button>
+                        <button class="btn btn-secondary" style="margin: 4px 0;">Botón Secundario</button>
+                        <button class="btn btn-tertiary" style="margin: 4px 0;">Botón Terciario</button>
+                    </div>
+
+                    <h4 class="mb-s">Estados</h4>
+                    <div class="d-flex demo-buttons flex-wrap">
+                        <button class="btn btn-primary btn-small">Normal</button>
+                        <button class="btn btn-primary btn-small" disabled>Disabled</button>
+                    </div>
+                </div>
+                
+                <div class="col-6">
+                    <h4 class="mb-s">Tamaños</h4>
+                    <div class="d-flex flex-column demo-buttons mb-m">
+                        <button class="btn btn-primary btn-small" style="margin: 4px 0;">Pequeño</button>
+                        <button class="btn btn-primary" style="margin: 4px 0;">Normal</button>
+                        <button class="btn btn-primary btn-large" style="margin: 4px 0;">Grande</button>
+                    </div>
+
+                    <h4 class="mb-s">Con Iconos</h4>
+                    <div class="d-flex demo-buttons align-center">
+                        <button class="btn btn-icon btn-primary">+</button>
+                        <button class="btn btn-icon btn-secondary">×</button>
+                        <button class="btn btn-icon btn-tertiary">?</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Formularios -->
+        <section id="formularios" class="card main-section" style="margin-bottom: 80px;">
+            <h2 class="mb-m">Formularios</h2>
+            
+            <div class="row">
+                <div class="col-6">
+                    <div class="form-group">
+                        <label class="form-label">Input Normal</label>
+                        <input type="text" class="form-input" placeholder="Placeholder text">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Input con Éxito</label>
+                        <input type="email" class="form-input success" value="usuario@ejemplo.com">
+                        <div class="form-success-text">Email válido</div>
+                    </div>
+
+                    <div class="form-group mb-0">
+                        <label class="form-label">Input con Error</label>
+                        <input type="password" class="form-input error">
+                        <div class="form-error-text">Campo requerido</div>
+                    </div>
+                </div>
+                
+                <div class="col-6">
+                    <div class="form-group">
+                        <label class="form-label">Textarea</label>
+                        <textarea class="form-textarea" placeholder="Mensaje..." rows="3"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Select</label>
+                        <select class="form-select">
+                            <option>Selecciona una opción</option>
+                            <option>Opción 1</option>
+                            <option>Opción 2</option>
+                        </select>
+                    </div>
+
+                    <div class="form-checkbox mb-0">
+                        <input type="checkbox" id="terms">
+                        <label for="terms">Checkbox option</label>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Componentes -->
+        <section id="componentes" class="card main-section" style="margin-bottom: 80px;">
+            <h2 class="mb-m">Componentes</h2>
+            
+            <div class="row">
+                <div class="col-6">
+                    <h4 class="mb-s">Cards</h4>
+                    <div class="card mb-m" style="padding: 12px;">
+                        <h4 class="card-title mb-s" style="font-size: 16px;">Título de Card</h4>
+                        <p class="body-small mb-s">Contenido de ejemplo para mostrar el estilo de las cards.</p>
+                        <button class="btn btn-primary btn-small">Acción</button>
+                    </div>
+
+                    <h4 class="mb-s">Alertas</h4>
+                    <div class="alert alert-success" style="padding: 8px 12px; margin-bottom: 8px;">
+                        <span class="body-small">Mensaje de éxito</span>
+                    </div>
+                    <div class="alert alert-error" style="padding: 8px 12px; margin-bottom: 0;">
+                        <span class="body-small">Mensaje de error</span>
+                    </div>
+                </div>
+                
+                <div class="col-6">
+                    <h4 class="mb-s">Badges</h4>
+                    <div class="d-flex flex-wrap mb-m" style="gap: 8px;">
+                        <span class="badge badge-primary" style="margin: 0;">Primario</span>
+                        <span class="badge badge-success" style="margin: 0;">Éxito</span>
+                        <span class="badge badge-error" style="margin: 0;">Error</span>
+                        <span class="badge badge-warning" style="margin: 0;">Aviso</span>
+                    </div>
+
+                    <h4 class="mb-s">Estados</h4>
+                    <div class="d-flex align-center" style="gap: 16px;">
+                        <div class="spinner"></div>
+                        <span class="badge badge-info" style="margin: 0;">Activo</span>
+                        <span class="caption text-tertiary">Loading...</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Espaciado -->
+        <section id="espaciado" class="card main-section" style="margin-bottom: 80px;">
+            <h2 class="mb-m">Sistema de Espaciado</h2>
+            
+            <div class="row">
+                <div class="col-6">
+                    <h4 class="mb-s">Espaciado Estándar</h4>
+                    <div class="mb-m">
+                        <div class="d-flex align-center gap-s mb-xs">
+                            <div style="width: 4px; height: 16px; background-color: #8DB580;"></div>
+                            <span class="body-small">XS: 4px</span>
+                        </div>
+                        <div class="d-flex align-center gap-s mb-xs">
+                            <div style="width: 8px; height: 16px; background-color: #8DB580;"></div>
+                            <span class="body-small">S: 8px</span>
+                        </div>
+                        <div class="d-flex align-center gap-s mb-xs">
+                            <div style="width: 16px; height: 16px; background-color: #8DB580;"></div>
+                            <span class="body-small">M: 16px</span>
+                        </div>
+                        <div class="d-flex align-center gap-s mb-xs">
+                            <div style="width: 24px; height: 16px; background-color: #8DB580;"></div>
+                            <span class="body-small">L: 24px</span>
+                        </div>
+                        <div class="d-flex align-center gap-s mb-xs">
+                            <div style="width: 32px; height: 16px; background-color: #8DB580;"></div>
+                            <span class="body-small">XL: 32px</span>
+                        </div>
+                        <div class="d-flex align-center gap-s">
+                            <div style="width: 48px; height: 16px; background-color: #8DB580;"></div>
+                            <span class="body-small">XXL: 48px</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-6">
+                    <h4 class="mb-s">Grid System</h4>
+                    <div class="mb-xs">
+                        <div style="background-color: #8DB580; padding: 4px 8px; margin-bottom: 2px; border-radius: 4px; font-size: 11px;">col-12</div>
+                    </div>
+                    <div class="d-flex gap-xs mb-xs">
+                        <div style="background-color: #8DB580; padding: 4px 8px; border-radius: 4px; font-size: 11px; flex: 1;">col-6</div>
+                        <div style="background-color: #8DB580; padding: 4px 8px; border-radius: 4px; font-size: 11px; flex: 1;">col-6</div>
+                    </div>
+                    <div class="d-flex gap-xs">
+                        <div style="background-color: #8DB580; padding: 4px 8px; border-radius: 4px; font-size: 11px; flex: 1;">col-4</div>
+                        <div style="background-color: #8DB580; padding: 4px 8px; border-radius: 4px; font-size: 11px; flex: 1;">col-4</div>
+                        <div style="background-color: #8DB580; padding: 4px 8px; border-radius: 4px; font-size: 11px; flex: 1;">col-4</div>
+                    </div>
+                    
+                    <h4 class="mb-s mt-m">Animaciones</h4>
+                    <div class="d-flex align-center" style="gap: 16px;">
+                        <div class="spinner"></div>
+                        <button class="btn btn-primary btn-small pulse" style="margin: 0;">Pulse Effect</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="py-l text-center">
+            <div class="divider"></div>
+            <p class="caption text-secondary">Guía de Estilos - Design System v1.0</p>
+        </footer>
+    </div>
+</body>
+</html>
